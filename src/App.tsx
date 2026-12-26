@@ -13,6 +13,8 @@ import { PhysicsExplorerView } from './components/views/PhysicsExplorerView';
 import { SimulatorsHubView } from './components/views/SimulatorsHubView';
 import { getComponent, getDefaultComponentForScene } from './data/components';
 import { LAB_SECTIONS, SCENE_META } from './data/navigation';
+import { AxiomCopilot } from './components/AxiomCopilot';
+import { SILICON_AXIOM_KNOWLEDGE } from './data/axiomConfig';
 import type { ExplanationLevel, ExplodeState, SceneId, SectionId, SimId } from './types/silicon';
 
 const SiliconViewport3D = lazy(() =>
@@ -336,6 +338,8 @@ export function App() {
           onJumpSim={handleOpenSim}
         />
       )}
+
+      <AxiomCopilot knowledge={SILICON_AXIOM_KNOWLEDGE} />
     </div>
   );
 }
